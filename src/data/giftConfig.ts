@@ -47,13 +47,13 @@ export const GIFT_CONFIG = {
     "You believe in me when I don't",
     "With you, I feel at home",
   ],
-  letter: `My love,
+  letter: `আমার ভালোবাসা,
 
-Of all the people in the world, you are the most special one to me. Thank you for every laugh and every ordinary day.
+পৃথিবীর সব মানুষের মধ্যে তুমিই আমার কাছে সবচেয়ে বেশি আপন, সবচেয়ে বিশেষ। তোমার প্রতিটি হাসি আর আমাদের প্রতিটি সাধারণ দিনকে অসাধারণ করে তোলার জন্য অনেক ধন্যবাদ।
 
-This new year, I want more of all of it, with you.
+এই নতুন বছরে, আমি শুধু তোমাকেই চাই—আমার প্রতিটি দিন, প্রতিটি হাসি আর প্রতিটি মুহূর্তে।
 
-Happy New Year. ❤️`,
+শুভ নববর্ষ, আমার জান। ❤️`,
   promises: [
     "Hold your hand in every crowd",
     "Listen before I argue",
