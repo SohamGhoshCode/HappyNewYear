@@ -53,7 +53,7 @@ export const GIFT_CONFIG = {
 
 এই নতুন বছরে, আমি শুধু তোমাকেই চাই—আমার প্রতিটি দিন, প্রতিটি হাসি আর প্রতিটি মুহূর্তে।
 
-শুভ নববর্ষ, আমার জান। ❤️`,
+শুভ নববর্ষ, Amar Aastha। ❤️`,
   promises: [
     "Hold your hand in every crowd",
     "Listen before I argue",
