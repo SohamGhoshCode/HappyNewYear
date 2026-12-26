@@ -76,7 +76,7 @@ Happy New Year. ❤️`,
     "Lucky to have you! 🍀",
   ],
   dateIdeas: [
-    "Midnight ice cream & long drive 🍦",
+    "Date at Coimbatore 💛",
     "Sunset walk holding hands 🌅",
     "Cozy movie marathon with snacks 🎬",
     "Surprise weekend getaway together ✈️",
